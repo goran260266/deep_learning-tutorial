@@ -1,0 +1,5 @@
+from deep_learning_tutorial import hello
+
+
+def test_hello() -> None:
+    assert hello() == "Hello from deep-learning-tutorial!"
