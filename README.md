@@ -5,8 +5,8 @@
 ### 1.1 Verzeichnis anlegen und hineinwechseln
 
 ```powershell
-mkdir C:\Artificial Intelligence\machine_learning-tutorial
-cd C:\Artificial Intelligence\machine_learning-tutorial
+mkdir C:\Artificial Intelligence\deep_learning-tutorial
+cd C:\Artificial Intelligence\deep_learning-tutorial
 ```
 
 ### 1.2 Projektverzeichnis bereinigen und initialisieren
@@ -51,7 +51,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 
 ```powershell
 git clone <URL-des-GitHub-Repos>
-cd machine_learning-tutorial
+cd deep_learning-tutorial
 
 # Umgebung aus pyproject.toml/uv.lock herstellen
 uv sync
